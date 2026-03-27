@@ -1,0 +1,13 @@
+/* Font */
+.f-header-md {
+  font: var(--header-md);
+}
+
+.f-header-sm {
+  font: var(--header-sm);
+}
+
+/* Color */
+.c-text-heading {
+  color: var(--text-heading);
+}
