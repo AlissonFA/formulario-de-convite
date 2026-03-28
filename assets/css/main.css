@@ -1,0 +1,142 @@
+main {
+
+  & form {
+
+    & .about {
+      
+      & .icon-title {
+        display: flex; /* lado a lado */
+        align-items: center; /* alinhar ícone e titulo */
+
+        gap: 12px; /* espaço entre ícone e titulo */
+      }
+
+      & .content {
+        
+        & .title input {
+          padding: 0 16px;
+          width: 560px;
+          height: 48px;
+        }
+
+        & .grid {
+          display: grid;
+          grid-template-columns: repeat(2, 272px);
+          gap: 16px;
+
+          & .start input {
+            width: 272px;
+            height: 48px;
+            padding: 13px 16px; /* Cima e Baixo | Esquerda e Direita */
+
+            /* estilizando "placeholder" da data */
+            &::-webkit-datetime-edit {
+              text-transform: uppercase;
+              font: var(--body-md-regular);
+              color: var(--input-placeholder);
+            }
+
+            /* removendo icone da data */
+            &::-webkit-calendar-picker-indicator {
+              opacity: 0; /* display: none não é bom para acessibilidade */
+            }
+
+            /* Eu não sei colocar a vírgula após o campo de ano */
+          }
+
+          & .end input {
+            width: 272px;
+            height: 48px;
+            padding: 13px 16px; /* Cima e Baixo | Esquerda e Direita */
+
+            /* estilizando "placeholder" da data */
+            &::-webkit-datetime-edit {
+              text-transform: uppercase;
+              font: var(--body-md-regular);
+              color: var(--input-placeholder);
+            }
+
+            /* removendo icone da data */
+            &::-webkit-calendar-picker-indicator {
+              opacity: 0; /* display: none não é bom para acessibilidade */
+            }
+
+            /* Eu não sei colocar a vírgula após o campo de ano */
+          }
+
+          & .type {
+            margin-bottom: 16px;
+            
+            & .toggle {
+              display: flex;
+              background-color: var(--input-base); /* cor do fundo */
+              border: 1px solid var(--input-stroke);
+              border-radius: 8px;
+              padding: 4px;
+              width: 272px;
+              height: 48px;
+              gap: 4px;
+
+              & label {
+                cursor: pointer; /* setinha ao passar o mouse em cima */
+
+                & input {
+                  display: none; /* remove as bolinhas do radio */
+                }
+
+                & .button {
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  gap: 8px; /* espaço entre icone e texto */
+                  font: var(--body-sm-regular);
+                  color: var(--text-body);
+                  width: 129px; /* referente a cor de quando clica */
+                  height: 40px; /* referente a cor de quando clica */
+                  border-radius: 5px;
+
+                  & img {
+                    width: 16px;
+                    height: 16px;
+                  }
+                }
+
+                /* referente a quando clica */
+                & input:checked + .button {
+                  background-color: var(--shape-button);
+                  font: var(--body-sm-semibold);
+                  color: var(--text-heading);
+
+                  & img {
+                    /* Não sei por o botão azul, acho que tem que usar código svg */
+                  }
+                }
+              }
+            }
+          }
+
+          & .local input {
+            width: 272px;
+            height: 48px;
+            padding: 13px 16px; /* Cima e Baixo | Esquerda e Direita */
+          }
+        }
+
+        & .description textarea {
+          width: 560px; /* tamanho da caixa */
+          height: 136px; /* altura da caixa */
+          padding: 16px; /* espaço para o placeholder */
+          background-color: var(--input-base);
+
+          border: 1px solid var(--input-stroke);
+          border-radius: 8px;
+
+          &:focus {
+            outline: 1px solid var(--brand-light);
+          }
+        }
+      }
+    }
+  }
+
+}

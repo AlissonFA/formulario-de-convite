@@ -5,18 +5,24 @@
 }
 
 :root {
-  /* Fonts */ /* AJUSTAR ISSO QUANDO VOLTAR, FALTA ARRUMAR OS SIZES */
+  /* Fonts */
   --font-family-logo: "Leckerli One", sans-serif;
-  --logo: 40px var(--font-family-logo);
+  --logo: 400 40px var(--font-family-logo);
 
   --font-family-header: "Baloo 2", sans-serif;
-  --header-md: 28px var(--font-family-header);
-  --header-sm: 18px var(--font-family-header);
+  --header-md: 700 28px var(--font-family-header);
+  --header-sm: 700 18px var(--font-family-header);
 
-  --font-family-body: "Open Sans", sans-serif;
-  --body-md: 16px var(--font-family-body);
-  --body-sm: 14px var(--font-family-body);
-  --body-xs: 12px var(--font-family-body);
+  --font-family-body: "Open Sans", sans-serif; /* regular: 400; semibold: 600 */
+  /* regular */
+  --body-md-regular: 400 16px var(--font-family-body);
+  --body-sm-regular: 400 14px var(--font-family-body);
+  --body-xs-regular: 400 12px var(--font-family-body);
+
+  /* semibold */
+  --body-md-semibold: 600 16px var(--font-family-body);
+  --body-sm-semibold: 600 14px var(--font-family-body);
+  --body-xs-semibold: 600 12px var(--font-family-body);
 
   /* Cores */
   /* Brand */

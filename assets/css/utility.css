@@ -7,7 +7,59 @@
   font: var(--header-sm);
 }
 
+.body-sm-regular {
+  font: var(--body-sm-regular);
+}
+
 /* Color */
 .c-text-heading {
   color: var(--text-heading);
+}
+
+.c-text-body {
+  color: var(--text-body);
+}
+
+/* Espaçamento */
+.margin-bottom-40 {
+  margin-bottom: 40px;
+}
+
+.margin-top-24 {
+  margin-top: 24px;
+}
+
+.margin-bottom-12 {
+  margin-bottom: 12px;
+}
+
+.margin-bottom-16 {
+  margin-bottom: 16px;
+}
+
+/* icon */
+.icon-24 {
+  width: 24px;
+  height: 24px;
+}
+
+/* input */
+.input-base {
+  background-color: var(--input-base);
+  border: 1px solid var(--input-stroke); /* isso aqui remove a borda do input */
+
+  &::placeholder{
+    color: var(--input-placeholder);
+    font: var(--body-md-regular);
+  }
+
+  /* trocando cor quando clica */
+  &:focus {
+    outline: 1px solid var(--brand-light);
+  }
+}
+
+/* border-radius */
+.border-radius-8 {
+  border-radius: 8px;
 }

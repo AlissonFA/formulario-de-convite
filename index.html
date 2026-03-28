@@ -8,6 +8,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Festivite</title>
 
+  <link rel="shortcut icon" href="./assets/icons/Logo.svg" type="image/x-icon">
+
   <link rel="stylesheet" href="./assets/css/index.css">
 
   <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Leckerli+One&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
@@ -16,11 +18,72 @@
   <aside></aside>
 
   <main>
-    <h1 class="f-header-md c-text-heading">Crie seu convite</h1>
+    <h1 class="f-header-md c-text-heading margin-bottom-40">Crie seu convite</h1>
 
     <form>
 
-      <section class="about"></section>
+      <section class="about">
+        <!-- icone e titulo -->
+        <div class="icon-title">
+          <img class="icon-24" src="./assets/icons/calendar.svg" alt="Calendário">
+
+          <h2 class="f-header-sm c-text-heading">Sobre o evento</h2>
+        </div>
+
+        <!-- conteúdo-->
+        <div class="content">
+          <!-- futuramente tenho que trocar todos os p por label -->
+          <div class="title">
+            <p class="body-sm-regular c-text-body margin-top-24 margin-bottom-12">Título</p>
+            
+            <input class="input-base border-radius-8 margin-bottom-16" type="text" name="nome-evento" placeholder="Nome do evento">
+          </div>
+
+          <div class="grid">
+            <div class="start">
+              <p class="body-sm-regular c-text-body margin-bottom-12">Início</p>
+              <input class="input-base border-radius-8" type="datetime-local" name="date-start">
+            </div>
+
+            <div class="end">
+              <p class="body-sm-regular c-text-body margin-bottom-12">Fim</p>
+              <input class="input-base border-radius-8" type="datetime-local" name="date-end">
+              
+            </div>
+
+            <div class="type">
+              <p class="body-sm-regular c-text-body margin-bottom-12">Tipo</p>
+              <div class="toggle">
+                <label>
+                  <input type="radio" name="type" value="presencial" checked>
+                  <div class="button">
+                    <img src="./assets/icons/building-2.svg" alt="Apartamento">
+                    <span>Presencial</span>
+                  </div>
+                </label>
+
+                <label>
+                  <input type="radio" name="type" value="online">
+                  <div class="button">
+                    <img src="./assets/icons/video.svg" alt="Câmera">
+                    <span>Online</span>
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <div class="local">
+              <p class="body-sm-regular c-text-body margin-bottom-12">Local</p>
+              <input class="input-base border-radius-8" type="text" name="local" placeholder="Link ou endereço">
+            </div>
+          </div>
+
+          <div class="description">
+            <p class="body-sm-regular c-text-body margin-bottom-12">Descrição</p>
+            <textarea name="description" placeholder="Escreva sobre os detalhes do evento"></textarea>
+          </div>
+        </div>
+      </section>
 
       <section class="customization"></section>
 
