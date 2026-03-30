@@ -64,4 +64,7 @@ body {
   background-color: var(--shape-body);
   border: 20px var(--shape-background);
   padding: 80px 130px; /* Cima e Baixo | Esquerda e Direita */
+  
+  display: flex;
+  justify-content: center;
 }

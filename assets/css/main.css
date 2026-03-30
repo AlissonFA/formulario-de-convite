@@ -1,5 +1,4 @@
 main {
-
   & form {
 
     & .about {
@@ -133,6 +132,118 @@ main {
 
           &:focus {
             outline: 1px solid var(--brand-light);
+          }
+        }
+      }
+    }
+
+    & .customization {
+      & .icon-title {
+        margin-top: 48px; /* espaço entre para o sobre */
+
+        display: flex; /* lado a lado */
+
+        gap: 12px; /* espaço entre icone e texto */
+
+        margin-bottom: 24px;
+      }
+
+      & .colors {
+        p {
+          color: #ffff;
+        }
+        
+        & .circles {
+          display: flex;
+          gap: 12px;
+        }
+
+        & .border-selection {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+
+          width: 40px;
+          height: 40px;
+
+          background-color: var(--shape-button);
+          border-radius: 999px;
+          
+          & .brand-light-circle {
+            width: 28px;
+            height: 28px;
+            background-color: var(--brand-light);
+            border-radius: 999px;
+          }
+
+          & .navy-circle {
+            width: 28px;
+            height: 28px;
+            background-color: var(--accent-navy);
+            border-radius: 999px;
+          }
+
+          & .purple-circle {
+            width: 28px;
+            height: 28px;
+            background-color: var(--accent-purple);
+            border-radius: 999px;
+          }
+
+          & .fuschia-circle {
+            width: 28px;
+            height: 28px;
+            background-color: var(--accent-fuschia);
+            border-radius: 999px;
+          }
+
+          & .pink-circle {
+            width: 28px;
+            height: 28px;
+            background-color: var(--accent-pink);
+            border-radius: 999px;
+          }
+
+          & .danger-circle {
+            width: 28px;
+            height: 28px;
+            background-color: var(--feedback-danger);
+            border-radius: 999px;
+          }
+
+          & .orange-circle {
+            width: 28px;
+            height: 28px;
+            background-color: var(--accent-orange);
+            border-radius: 999px;
+          }
+
+          & .yellow-circle {
+            width: 28px;
+            height: 28px;
+            background-color: var(--accent-yellow);
+            border-radius: 999px;
+          }
+
+          & .lime-circle {
+            width: 28px;
+            height: 28px;
+            background-color: var(--accent-lime);
+            border-radius: 999px;
+          }
+
+          & .green-circle {
+            width: 28px;
+            height: 28px;
+            background-color: var(--accent-green);
+            border-radius: 999px;
+          }
+
+          & .cyan-circle {
+            width: 28px;
+            height: 28px;
+            background-color: var(--accent-cyan);
+            border-radius: 999px;
           }
         }
       }
