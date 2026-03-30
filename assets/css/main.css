@@ -1,8 +1,6 @@
 main {
   & form {
-
     & .about {
-      
       & .icon-title {
         display: flex; /* lado a lado */
         align-items: center; /* alinhar ícone e titulo */
@@ -11,7 +9,6 @@ main {
       }
 
       & .content {
-        
         & .title input {
           padding: 0 16px;
           width: 560px;
@@ -65,7 +62,7 @@ main {
 
           & .type {
             margin-bottom: 16px;
-            
+
             & .toggle {
               display: flex;
               background-color: var(--input-base); /* cor do fundo */
@@ -106,9 +103,9 @@ main {
                   font: var(--body-sm-semibold);
                   color: var(--text-heading);
 
-                  & img {
-                    /* Não sei por o botão azul, acho que tem que usar código svg */
-                  }
+                  /* & img {
+                    Não sei por o botão azul, acho que tem que usar código svg
+                  } */
                 }
               }
             }
@@ -152,7 +149,7 @@ main {
         p {
           color: #ffff;
         }
-        
+
         & .circles {
           display: flex;
           gap: 12px;
@@ -168,7 +165,7 @@ main {
 
           background-color: var(--shape-button);
           border-radius: 999px;
-          
+
           & .brand-light-circle {
             width: 28px;
             height: 28px;
@@ -249,5 +246,4 @@ main {
       }
     }
   }
-
 }
