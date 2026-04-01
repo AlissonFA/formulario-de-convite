@@ -65,6 +65,9 @@ main {
 
             & .toggle {
               display: flex;
+              align-items: center;
+              justify-content: center;
+
               background-color: var(--input-base); /* cor do fundo */
               border: 1px solid var(--input-stroke);
               border-radius: 8px;
@@ -256,10 +259,6 @@ main {
             background-color: var(--accent-cyan);
             border-radius: 999px;
           }
-
-          
-
-          
         }
       }
 
@@ -316,7 +315,147 @@ main {
                 font: var(--body-sm-regular);
               }
             }
+          }
+        }
+      }
+
+      & .footer {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+
+        & .style {
+          width: 176px;
+          height: 79px;
+          & p {
+            margin-top: 28px;
+            font: var(--body-sm-regular);
+            color: var(--text-body);
+            margin-bottom: 12px;
+          }
+
+          & .toggle {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            cursor: pointer;
+
+            /* tirando o checkbox padrão */
+            & input {
+              display: none;
+
+              /* modo claro */
+              &:checked + .switch .ball {
+                transform: translateX(30px);
+                background-color: var(--text-heading);
+              }
+
+              &:checked + .switch {
+                background-color: var(--brand-light);
+              }
+
+              /* Texto: Claro (checkbox marcado) */
+              &:checked ~ .text-mode {
+                &::after {
+                  content: "Claro";
+                }
+              }
+            }
+
+            & .switch {
+              display: flex;
+              align-items: center;
+              padding: 4px;
+              width: 64px;
+              height: 32px;
+              background-color: var(--input-base);
+              border: 1px solid var(--input-stroke);
+              border-radius: 999px;
+
+              & .ball {
+                width: 24px;
+                height: 24px;
+                background-color: var(--input-stroke);
+                border-radius: 50%; /* bolinha */
+                transition: all 0.3s ease; /* animação do toggle */
+              }
+            }
+
+            & .text-mode {
+              font: var(--body-sm-regular);
+              color: var(--text-heading);
+
+              /* Texto: Escuro (checkbox desmarcado) */
+              &::after {
+                content: "Escuro";
+              }
+            }
+          }
+        }
+
+        & .cover {
+          display: flex;
+          flex-direction: column;
+          width: 368px;
+          height: 79px;
+
+          p {
+            margin-top: 28px;
+            font: var(--body-sm-regular);
+            color: var(--text-body);
+            margin-bottom: 12px;
+          }
+
+          & .upload-button {
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+
+            /* Escondendo input padrão */
+            & input {
+              display: none;
+            }
+          }
+
+          & .button-content {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            width: 119px;
+            height: 40px;
+            background-color: var(--shape-button);
+            border-radius: 8px;
+
+            & img {
+              width: 16px;
+              height: 16px;
+            }
+
+            & span {
+              margin-left: 0;
+              font: var(--body-sm-semibold);
+              color: var(--text-heading);
+            }
+          }
+
+          & span {
+            margin-left: 12px;
+            font: var(--body-md-regular);
+            color: var(--input-placeholder);
+          }
+
+          & .error-container {
+            display: none;
+            margin-top: 8px;
+            align-items: center;
+            gap: 8px;
             
+            & span {
+              font: var(--body-xs-regular);
+              color: var(--feedback-danger);
+              margin-left: 0; /* O span tem margin automático, isso aqui é pra definir pra 0 */
+            }
           }
         }
       }
