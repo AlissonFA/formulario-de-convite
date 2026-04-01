@@ -96,49 +96,176 @@
           
           <div class="circles">
 
-            <div class="border-selection">
+            <!-- eu tinha feito tudo com div, mas div não da pra marcar, então mudei pra label com radio -->
+            <label class="border-selection">
+              <input type="radio" name="main-color" value="brand-light" checked> <!-- o name de todos os input tem que ser o mesmo, para poder selecionar apenas um por vez; se tiver nomes diferentes cada um vai ser marcado individualmente -->
               <div class="brand-light-circle"></div>
-            </div>
+            </label>
 
-            <div class="border-selection">
+            <label class="border-selection">
+              <input type="radio" name="main-color" value="navy">
               <div class="navy-circle"></div>
-            </div>
+            </label>
 
-            <div class="border-selection">
+            <label class="border-selection">
+              <input type="radio" name="main-color" value="purple">
               <div class="purple-circle"></div>
-            </div>
+            </label>
 
-            <div class="border-selection">
+            <label class="border-selection">
+              <input type="radio" name="main-color" value="fuschia">
               <div class="fuschia-circle"></div>
-            </div>
+            </label>
 
-            <div class="border-selection">
+            <label class="border-selection">
+              <input type="radio" name="main-color" value="pink">
               <div class="pink-circle"></div>
-            </div>
+            </label>
 
-            <div class="border-selection">
+            <label class="border-selection">
+              <input type="radio" name="main-color" value="danger">
               <div class="danger-circle"></div>
-            </div>
+            </label>
             
-            <div class="border-selection">
+            <label class="border-selection">
+              <input type="radio" name="main-color" value="orange">
               <div class="orange-circle"></div>
-            </div>
+            </label>
 
-            <div class="border-selection">
+            <label class="border-selection">
+              <input type="radio" name="main-color" value="yellow">
               <div class="yellow-circle"></div>
-            </div>
+            </label>
 
-            <div class="border-selection">
+            <label class="border-selection">
+              <input type="radio" name="main-color" value="lime">
               <div class="lime-circle"></div>
-            </div>
+            </label>
 
-            <div class="border-selection">
+            <label class="border-selection">
+              <input type="radio" name="main-color" value="green">
               <div class="green-circle"></div>
-            </div>
+            </label>
 
-            <div class="border-selection">
+            <label class="border-selection">
+              <input type="radio" name="main-color" value="cyan">
               <div class="cyan-circle"></div>
-            </div>
+            </label>
+          </div>
+        </div>
+
+        <div class="themes margin-top-28">
+          <p class="body-sm-regular margin-bottom-16">Tema do evento</p>
+
+          <div class="items">
+            <!-- Aniversário -->
+            <label class="theme-item">
+              <input type="radio" name="theme" value="birthday" checked>
+
+              <figure>
+                <img src="./assets/images/Image.png" alt="Aniversário">
+                <figcaption>Aniversário</figcaption>
+              </figure>
+            </label>
+
+            <!-- Infantil -->
+            <label class="theme-item">
+              <input type="radio" name="theme" value="children">
+              <figure>
+                <img src="./assets/images/Image-1.png" alt="Infantil">
+                <figcaption>Infantil</figcaption>
+              </figure>
+            </label>
+
+            <!-- Formatura -->
+            <label class="theme-item">
+              <input type="radio" name="theme" value="graduation">
+              <figure>
+                <img src="./assets/images/Image-2.png" alt="Formatura">
+                <figcaption>Formatura</figcaption>
+              </figure>
+            </label>
+
+            <!-- Casamento -->
+            <label class="theme-item">
+              <input type="radio" name="theme" value="marriage">
+              <figure>
+                <img src="./assets/images/Image-3.png" alt="Casamento">
+                <figcaption>Casamento</figcaption>
+              </figure>
+            </label>
+
+            <!-- Chá de bebê -->
+            <label class="theme-item">
+              <input type="radio" name="theme" value="baby-shower">
+              <figure>
+                <img src="./assets/images/Image-4.png" alt="Chá de bebê">
+                <figcaption>Chá de bebê</figcaption>
+              </figure>
+            </label>
+
+            <!-- Chá de panela -->
+            <label class="theme-item">
+              <input type="radio" name="theme" value="bridal-shower">
+              <figure>
+                <img src="./assets/images/Image-5.png" alt="Chá de panela">
+                <figcaption>Chá de panela</figcaption>
+              </figure>
+            </label>
+
+            <!-- Carnaval -->
+            <label class="theme-item">
+              <input type="radio" name="theme" value="carnival">
+              <figure>
+                <img src="./assets/images/Image-6.png" alt="Carnaval">
+                <figcaption>Carnaval</figcaption>
+              </figure>
+            </label>
+
+            <!-- Páscoa -->
+            <label class="theme-item">
+              <input type="radio" name="theme" value="easter">
+              <figure>
+                <img src="./assets/images/Image-7.png" alt="Páscoa">
+                <figcaption>Páscoa</figcaption>
+              </figure>
+            </label>
+
+            <!-- São João -->
+            <label class="theme-item">
+              <input type="radio" name="theme" value="saint-john">
+              <figure>
+                <img src="./assets/images/Image-8.png" alt="São João">
+                <figcaption>São João</figcaption>
+              </figure>
+            </label>
+
+            <!-- Halloween -->
+            <label class="theme-item">
+              <input type="radio" name="theme" value="halloween">
+              <figure>
+                <img src="./assets/images/Image-9.png" alt="Halloween">
+                <figcaption>Halloween</figcaption>
+              </figure>
+            </label>
+
+            <!-- Natal -->
+            <label class="theme-item">
+              <input type="radio" name="theme" value="christmas">
+              <figure>
+                <img src="./assets/images/Image-10.png" alt="Natal">
+                <figcaption>Natal</figcaption>
+              </figure>
+            </label>
+
+            <!-- Outro -->
+            <label class="theme-item">
+              <input type="radio" name="theme" value="other">
+              <figure>
+                <img src="./assets/images/Image-11.png" alt="Outro">
+                <figcaption>Outro</figcaption>
+              </figure>
+            </label>
           </div>
         </div>
       </section>
