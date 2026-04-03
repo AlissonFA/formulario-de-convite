@@ -21,7 +21,7 @@ fileInput.addEventListener("change", function () {
     fileNameSpan.textContent = "Nenhum arquivo selecionado";
 
     // Volta para a cor padrão caso o usuário cancele
-    fileNameSpan.style.color = "var(--input-placeholder)"
+    fileNameSpan.style.color = "var(--input-placeholder)";
 
     // Mostra o erro
     errorDiv.style.display = "flex";

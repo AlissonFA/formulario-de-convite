@@ -52,7 +52,7 @@
   background-color: var(--input-base);
   border: 1px solid var(--input-stroke); /* isso aqui remove a borda do input */
 
-  &::placeholder{
+  &::placeholder {
     color: var(--input-placeholder);
     font: var(--body-md-regular);
   }

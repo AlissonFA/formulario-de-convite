@@ -117,7 +117,8 @@ body {
 }
 
 /* Sem isso aqui os marcadores de digitar ficam escuros */
-input, textarea {
+input,
+textarea {
   font: var(--body-md-regular);
   color: var(--text-heading);
 }

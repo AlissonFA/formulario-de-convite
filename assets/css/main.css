@@ -458,7 +458,7 @@ main {
             margin-top: 8px;
             align-items: center;
             gap: 8px;
-            
+
             & span {
               font: var(--body-xs-regular);
               color: var(--feedback-danger);
@@ -490,38 +490,38 @@ main {
           }
 
           & input {
-              width: 560px;
-              height: 48px;
-              background-color: var(--input-base);
-              border: 1px solid var(--input-stroke);
-              border-radius: 8px;
-              padding: 13px 16px;
+            width: 560px;
+            height: 48px;
+            background-color: var(--input-base);
+            border: 1px solid var(--input-stroke);
+            border-radius: 8px;
+            padding: 13px 16px;
 
-              &::placeholder {
-                font: var(--body-md-regular);
-                color: var(--input-placeholder);
-              }
-
-              &:focus {
-                outline: 1px solid var(--brand-light);
-              }
-
-              &:required:invalid {
-                outline: 1px solid var(--feedback-danger);
-              }
+            &::placeholder {
+              font: var(--body-md-regular);
+              color: var(--input-placeholder);
             }
 
-            & .error-message {
-              margin-top: 8px;
-              display: flex;
-              align-items: center;
-              gap: 8px;
-              
-              & span {
-                font: var(--body-xs-regular);
-                color: var(--feedback-danger);
-              }
+            &:focus {
+              outline: 1px solid var(--brand-light);
             }
+
+            &:required:invalid {
+              outline: 1px solid var(--feedback-danger);
+            }
+          }
+
+          & .error-message {
+            margin-top: 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+
+            & span {
+              font: var(--body-xs-regular);
+              color: var(--feedback-danger);
+            }
+          }
         }
 
         & .flex {
