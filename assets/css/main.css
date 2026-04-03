@@ -106,9 +106,15 @@ main {
                   font: var(--body-sm-semibold);
                   color: var(--text-heading);
 
-                  /* & img {
-                    Não sei por o botão azul, acho que tem que usar código svg
-                  } */
+                  /* SVG */
+                  & svg path {
+                    fill: var(--brand-light);
+                  }
+                }
+
+                /* Cor inicial (não selecionado) */
+                & svg path {
+                  fill: var(--input-placeholder);
                 }
               }
             }
@@ -155,6 +161,8 @@ main {
 
         & .circles {
           display: flex;
+          align-items: center;
+          justify-content: center;
           gap: 12px;
         }
 
@@ -457,6 +465,225 @@ main {
               margin-left: 0; /* O span tem margin automático, isso aqui é pra definir pra 0 */
             }
           }
+        }
+      }
+    }
+
+    & .contact {
+      margin-top: 48px;
+
+      & .icon-title {
+        display: flex;
+        gap: 12px;
+        margin-bottom: 24px;
+      }
+
+      & .content {
+        & .name {
+          display: flex;
+          flex-direction: column;
+
+          & .h3 {
+            margin-bottom: 12px;
+            font: var(--body-sm-regular);
+            color: var(--text-body);
+          }
+
+          & input {
+              width: 560px;
+              height: 48px;
+              background-color: var(--input-base);
+              border: 1px solid var(--input-stroke);
+              border-radius: 8px;
+              padding: 13px 16px;
+
+              &::placeholder {
+                font: var(--body-md-regular);
+                color: var(--input-placeholder);
+              }
+
+              &:focus {
+                outline: 1px solid var(--brand-light);
+              }
+
+              &:required:invalid {
+                outline: 1px solid var(--feedback-danger);
+              }
+            }
+
+            & .error-message {
+              margin-top: 8px;
+              display: flex;
+              align-items: center;
+              gap: 8px;
+              
+              & span {
+                font: var(--body-xs-regular);
+                color: var(--feedback-danger);
+              }
+            }
+        }
+
+        & .flex {
+          display: flex;
+          gap: 16px;
+
+          & .mail {
+            display: flex;
+            flex-direction: column;
+
+            & span {
+              margin-top: 16px;
+              font: var(--body-sm-regular);
+              color: var(--text-body);
+              margin-bottom: 12px;
+            }
+
+            & input {
+              width: 272px;
+              height: 48px;
+              background-color: var(--input-base);
+              border: 1px solid var(--input-stroke);
+              border-radius: 8px;
+              padding: 13px 16px; /* Cima e baixo | Esquerda e direita */
+
+              &::placeholder {
+                font: var(--body-md-regular);
+                color: var(--input-placeholder);
+              }
+
+              &:focus {
+                outline: 1px solid var(--brand-light);
+              }
+            }
+          }
+
+          & .tel {
+            display: flex;
+            flex-direction: column;
+
+            & span {
+              margin-top: 16px;
+              font: var(--body-sm-regular);
+              color: var(--text-body);
+              margin-bottom: 12px;
+            }
+
+            & input {
+              width: 272px;
+              height: 48px;
+              background-color: var(--input-base);
+              border: 1px solid var(--input-stroke);
+              border-radius: 8px;
+              padding: 13px 16px;
+
+              &::placeholder {
+                font: var(--body-md-regular);
+                color: var(--input-placeholder);
+              }
+
+              &:focus {
+                outline: 1px solid var(--brand-light);
+              }
+            }
+          }
+        }
+      }
+    }
+
+    & hr {
+      border: none; /* Remove a borda padrão */
+      height: 1px; /* Espessura */
+      background-color: var(--input-stroke); /* Cor da linha */
+      width: 560px;
+      margin-top: 48px;
+      margin-bottom: 40px;
+    }
+
+    & .terms {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+
+      & .checkbox-container {
+        width: 520px;
+        height: 28px;
+
+        display: flex;
+        cursor: pointer;
+        font: var(--body-sm-regular);
+        color: var(--text-body);
+        gap: 12px;
+
+        & a {
+          font: var(--body-sm-semibold);
+          color: var(--brand-light);
+        }
+
+        /* Esconde checkbox padrão */
+        & input {
+          display: none;
+        }
+
+        /* Criando checkbox */
+        & .custom-checkbox {
+          width: 20px;
+          height: 20px;
+          border: 1px solid var(--input-stroke);
+          border-radius: 4px;
+
+          /* para alinhar o icone de check com o quadrado */
+          display: flex;
+          align-items: center;
+          justify-content: center;
+
+          & img {
+            width: 16px;
+            height: 16px;
+            display: none; /* Esconde por padrão o check */
+          }
+        }
+
+        /* Quando estiver marcado */
+
+        /* Quando o input estiver selecionado, muda a borda do quadrado */
+        & input:checked + .custom-checkbox {
+          border: 1px solid var(--brand-light);
+
+          /* Mostra o check dentro dele */
+          & img {
+            display: block;
+          }
+        }
+      }
+    }
+
+    & .generate {
+      margin-top: 48px;
+      display: flex;
+      justify-content: end;
+
+      & button {
+        width: 177px;
+        height: 48px;
+        background-color: var(--brand-light);
+        border: none; /* removendo borda */
+        border-radius: 8px;
+
+        /* ajustando texto */
+        font: var(--body-md-semibold);
+        color: var(--text-heading);
+
+        /* alinhando imagem e texto */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        gap: 12px;
+
+        & img {
+          width: 20px;
+          height: 20px;
         }
       }
     }

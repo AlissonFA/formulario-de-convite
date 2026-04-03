@@ -62,9 +62,62 @@
 
 body {
   background-color: var(--shape-body);
-  border: 20px var(--shape-background);
-  padding: 80px 130px; /* Cima e Baixo | Esquerda e Direita */
-  
-  display: flex;
-  justify-content: center;
+  overflow-x: hidden; /* Evita scroll horizontal */
+
+  /* Não entendi muito bem se é pra deixar isso ocupando a tela toda */
+  #app {
+    display: flex;
+    width: 100%;
+    min-height: 100vh; /* Ocupa toda a altura */
+    align-items: stretch;
+    justify-content: center;
+
+    & aside {
+      width: 400px;
+      height: 728px;
+      position: sticky; /* Fica fixa */
+      overflow: hidden; /* impede a imagem de vazar */
+      background-image: url(../images/Background.png);
+      background-size: cover;
+      border: 20px solid var(--shape-background);
+
+      & .logo-area {
+        padding: 32px;
+
+        & img {
+          width: 45.85px;
+          height: 48px;
+        }
+
+        & h1 {
+          font: var(--logo);
+          color: var(--accent-pink);
+          margin-top: 16px;
+          margin-bottom: 4px;
+        }
+
+        & p {
+          width: 336px;
+          font: var(--body-md-regular);
+          color: var(--text-heading);
+        }
+      }
+    }
+
+    & main {
+      border: 20px solid var(--shape-background);
+      padding: 80px 130px; /* Cima e Baixo | Esquerda e Direita */
+      width: 820px;
+
+      & form {
+        width: 560px;
+      }
+    }
+  }
+}
+
+/* Sem isso aqui os marcadores de digitar ficam escuros */
+input, textarea {
+  font: var(--body-md-regular);
+  color: var(--text-heading);
 }
