@@ -61,25 +61,28 @@
 }
 
 body {
-  background-color: var(--shape-body);
+  background-color: var(--shape-background);
+  width: 100%;
+  min-height: 100vh;
   overflow-x: hidden; /* Evita scroll horizontal */
+  border: 20px solid var(--shape-background);
 
   /* Não entendi muito bem se é pra deixar isso ocupando a tela toda */
   #app {
     display: flex;
-    width: 100%;
-    min-height: 100vh; /* Ocupa toda a altura */
-    align-items: stretch;
-    justify-content: center;
+    gap: 20px;
 
     & aside {
+      border-radius: 12px;
       width: 400px;
-      height: 728px;
+      height: 100vh;
+      
+      top: 0; /* Para quando rolar a página ela continuar ali */
       position: sticky; /* Fica fixa */
+
       overflow: hidden; /* impede a imagem de vazar */
       background-image: url(../images/Background.png);
       background-size: cover;
-      border: 20px solid var(--shape-background);
 
       & .logo-area {
         padding: 32px;
@@ -105,9 +108,19 @@ body {
     }
 
     & main {
-      border: 20px solid var(--shape-background);
+      /* Alinhamento */
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+
+      /* Borda */
+      border-radius: 12px;
+      background-color: var(--shape-body);
       padding: 80px 130px; /* Cima e Baixo | Esquerda e Direita */
       width: 820px;
+      flex: 1; /* Ocupar toda a width */
+      min-height: 100vh;
 
       & form {
         width: 560px;
